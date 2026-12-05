@@ -137,8 +137,8 @@ CGPA: 3.55 | 2017 to 2021
 
 <div align="center">
 
-  <a href="https://github.com/brunobritodev/awesome-github-stats">
-    <img src="https://awesome-github-stats.azurewebsites.net/user-stats/sulaiman013?cardType=level-alternate&theme=tokyonight" alt="sulaiman013's Level" />
+  <a href="https://github.com/sulaiman013">
+    <img src="https://streak-stats.demolab.com?user=sulaiman013&theme=tokyonight&hide_border=true" alt="sulaiman013's GitHub streak" />
   </a>
 
   <br />
