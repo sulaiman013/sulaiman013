@@ -74,7 +74,8 @@ Long-form field notes on Power BI, Microsoft Fabric and the modern data stack at
 
 **Data platform**
 ```
-Microsoft Fabric (OneLake, open mirroring, Lakehouse, Direct Lake) • Databricks • dbt • DuckDB • Delta Lake • PySpark • Snowflake
+Microsoft Fabric (OneLake, open mirroring, Lakehouse, Direct Lake) • Databricks • dbt
+DuckDB • Delta Lake • PySpark • Snowflake
 ```
 
 **Semantic models & BI**
